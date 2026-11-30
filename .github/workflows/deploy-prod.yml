@@ -3,7 +3,7 @@ name: Deploy Frontend Production to EC2
 on:
   push:
     branches:
-      - main
+      - prod
   workflow_dispatch:
 
 # ========================================================
